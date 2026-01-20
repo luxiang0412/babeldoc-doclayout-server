@@ -1,0 +1,34 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment variables
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# JetBrains
+.jbeval/
+
+# Reference projects (not part of this repo)
+BabelDOC/
+DocLayout-YOLO/
+
+# Model files
+*.pt
+*.onnx
+DocLayout_YOLO_*/
+
+# Logs
+*.log
